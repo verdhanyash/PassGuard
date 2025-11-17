@@ -39,7 +39,7 @@ PassGuard is your go-to **password manager** that locks your logins tight with *
 ### Installation
 1. **Clone the Repo**  
    ```bash
-   git clone https://github.com/iapoorv01/PassGuard.git
+   git clone https://github.com/verdhanyash/PassGuard.git
    cd PassGuard
    ```
 
